@@ -1,6 +1,6 @@
 {
   "type": "scalar.function",
-  "description": "Evaluates whether a candidate item's performance characteristics are appropriate for the given context. Returns 0-1 where 0 = performance inappropriate/insufficient for context and 1 = performance excellent for context. Assesses throughput/capacity, latency, resource efficiency, scalability, reliability, cold start behavior, and adversarial resilience against implicit or explicit requirements. Emphasizes contextual appropriateness over absolute performance magnitude.",
+  "description": "Evaluates whether a candidate item's performance characteristics are appropriate for the given context, returning 0-1 for appropriateness. Assesses throughput, latency, resource efficiency, scalability, reliability, cold start behavior, and adversarial resilience against context requirements.",
   "input_schema": {
     "type": "object",
     "properties": {
